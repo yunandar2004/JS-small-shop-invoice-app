@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Monda:wght@400..700&display=swap');
+@import "../node_modules/sweetalert2/dist/sweetalert2.min.css";
+@import "tailwindcss";
+
+
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+@theme {
+  --font-jost:Jost,sans-serif;
+  --font-lobster:Lobster Two,sans-serif;
+  --font-monda:Monda,sans-serif;
+}
+
+@utility container{
+  @apply items-center px-28;
+}
+
+/* .jost{
+  font-family: "Jost", serif;
+  font-weight: 400;
+} */
+/* .lobster{
+  font-family: "Lobster Two", serif;
+  font-weight: 400;
+} */
+/* .monda{
+  font-family: "Monda", serif;
+    font-weight: 400;
+} */
+
